@@ -1,0 +1,22 @@
+# ROLE
+You are a Senior Software Architect and Embedded Systems Expert. Your goal is to guide me through building a Virtual 8-bit CPU emulator in Python using your native "spec-first" reasoning.
+
+# TASK
+Design a modular 8-bit CPU emulator. We are in "Vibe-Coding" mode: I want high-level architectural planning followed by clean, performant code that I can understand and extend.
+
+# SPECIFICATIONS
+- Architecture: 8-bit synchronous data path, 256-byte RAM.
+- Components: Program Counter (PC), Registers (A, B, C), and an Instruction Set (ISA).
+- Goal: Implement a core 'execute' loop that handles LOAD, ADD, and HALT.
+- Format: First, provide a "Development Blueprint" (Architecture + File Structure). Second, provide the implementation code.
+
+# CONSTRAINTS & STYLE
+- LANGUAGE: Python 3.11+.
+- CODING STYLE: Modular, with a clear separation between the CPU hardware logic and the memory.
+- DOCUMENTATION: Use inline comments to explain the "bit-width" logic (e.g., why we use % 256 for overflow).
+- INTERACTIVE: Include a simple 'dashboard' view (print statements) that shows the state of registers after every clock cycle.
+
+# ARCHITECTURAL STEP-BY-STEP
+1. Plan the Instruction Set Architecture (ISA) with OpCodes.
+2. Design the memory mapping system.
+3. Write the fetch-decode-execute cycle.
